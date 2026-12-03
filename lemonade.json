@@ -4,14 +4,14 @@
       "maintainer": "flashedfiber",
       "oem": "oneplus",
       "device": "lemonade",
-      "filename": "Lunaris-AOSP-lemonade-UNOFFICIAL-3.12-GMS-2026070916.zip",
-      "download": "https://files.dataheaven.space/s/m9pQrWJWz3ppqmy/download",
-      "timestamp": 1783617441,
-      "md5": "9c297190d102a7093f6fbc678e05aef2",
-      "sha256": "23f0721523fd0c5d9c3c6632beb2a12d2fe03d484d8478b94a4a0d8e2d2c6720",
-      "size": 2940439146,
-      "version": "3.12",
-      "note": "⚠️ 9Issue with Discord's camera was related to Los Camera. It's replaced for time being with Graphene Cam until I find a permanent fix."
+      "filename": "Lunaris-AOSP-lemonade-UNOFFICIAL-3.13-GMS-2026120315.zip",
+      "download": "https://pixeldrain.tech/d/eVt6qsjC",
+      "timestamp": ,
+      "md5": "",
+      "sha256": "15e90925eed943859d59da53b20f3bfdb1bce3396c5cb9ab51f5ee50caaf0e94",
+      "size": 2972451456,
+      "version": "3.13",
+      "note": "OOS Cam , MEMC Levion kernel built-in. Thanks alot to Tony (varakumar) for his work on device trees and Superjammy as always."
     }
   ]
 }
